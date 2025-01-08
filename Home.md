@@ -25,5 +25,8 @@ If you want markview **_only_** for this plugin and no other files/buffers, set 
 
   }
 ```
+![README table on contents rendered using markview for styling](https://raw.githubusercontent.com/TheseusGrey/present.nvim/refs/heads/master/doc/markview1.png)
+
+![README code examples rendered with markview styling](https://raw.githubusercontent.com/TheseusGrey/present.nvim/refs/heads/master/doc/markview2.png)
 
 
